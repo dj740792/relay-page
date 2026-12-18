@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Sorted: your receipts, sorted",
+  title: "Sorted",
   description: "Snap your receipts and get a clean monthly expense report.",
 };
 

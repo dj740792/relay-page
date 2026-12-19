@@ -1,9 +1,16 @@
+import Hero from "@/_components/Hero";
+import HowItWorks from "@/_components/HowItWorks";
 import Navbar from "@/_components/Navbar";
 
 export default function page() {
   return (
-    <div className="h-screen w-screen">
+    <>
       <Navbar />
-    </div>
+      <main id="main">
+        <Hero />
+        <div/>
+        
+      </main>
+    </>
   );
 }

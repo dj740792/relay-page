@@ -1,5 +1,5 @@
 import Hero from "@/_components/Hero";
-import HowItWorks from "@/_components/HowItWorks";
+
 import Navbar from "@/_components/Navbar";
 
 export default function page() {
@@ -8,6 +8,7 @@ export default function page() {
       <Navbar />
       <main id="main">
         <Hero />
+        <div className="h-screen"></div>
         <div/>
         
       </main>

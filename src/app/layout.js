@@ -1,5 +1,7 @@
 import { Inter_Tight, Geist_Mono } from "next/font/google";
+import "lenis/dist/lenis.css";
 import "./globals.css";
+import SmoothScroll from "@/_components/SmoothScroll";
 
 const interTight = Inter_Tight({
   subsets: ["latin"],
@@ -19,7 +21,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${interTight.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+      <body>
+        <SmoothScroll>{children}</SmoothScroll>
+      </body>
     </html>
   );
 }
